@@ -20,7 +20,8 @@ print_help() {
 }
 
 assert_root
-assert_deps "git make gcc binwalk pcregrep"
+# Updated dependency check to use pcre2grep
+assert_deps "git make gcc binwalk pcre2grep"
 assert_args "$3"
 
 compile_unionfs() {
